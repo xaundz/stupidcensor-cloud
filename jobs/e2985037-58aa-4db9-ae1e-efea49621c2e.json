@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "e2985037-58aa-4db9-ae1e-efea49621c2e",
   "action": "search",
-  "status": "running",
+  "status": "ready",
   "repo": "xaundz/stupidcensor-cloud",
   "branch": "main",
   "trackId": "93453294",
@@ -10,9 +10,73 @@
   "trackArtist": "Воровская лапа, Валентин Дядька",
   "trackDurationMs": 126000,
   "createdAt": "2026-12-10T18:37:38Z",
-  "updatedAt": "2026-12-10T18:37:38Z",
-  "expiresAt": "2026-12-17T18:37:38Z",
+  "updatedAt": "2026-12-10T18:37:42Z",
+  "expiresAt": "2026-12-17T18:37:42Z",
   "etaSeconds": 45,
   "startedAt": "2026-12-10T18:37:38Z",
-  "runUrl": "https://github.com/xaundz/stupidcensor-cloud/actions/runs/48618349371"
+  "runUrl": "https://github.com/xaundz/stupidcensor-cloud/actions/runs/48618349371",
+  "candidates": [
+    {
+      "id": "cand-a2b4503f46",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=Fjf6XnULuzw",
+      "title": "Выдр King",
+      "artist": "",
+      "uploader": "Воровская лапа - Topic",
+      "durationMs": 127000,
+      "score": 0.951,
+      "warnings": [
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-1d9cd3ce46",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=DZzYqfEwPko",
+      "title": "Выдр King",
+      "artist": "",
+      "uploader": "Воровская лапа - Topic",
+      "durationMs": 127000,
+      "score": 0.951,
+      "warnings": [
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-7e4698c954",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=LJOyGHD7i2o",
+      "title": "Выдр King – Воровская лапа",
+      "artist": "",
+      "uploader": "Олег Овощенский",
+      "durationMs": 127000,
+      "score": 0.802,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-73053eecdc",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=Jth-Umwq5Mk",
+      "title": "Воровская лапа, Валентин дядька - Выдр king [ SPEED UP / NIGHTCORE ]",
+      "artist": "",
+      "uploader": "Mix",
+      "durationMs": 106000,
+      "score": 0.76,
+      "warnings": [
+        "изменён темп или обработка",
+        "автор загрузившего не совпадает",
+        "длительность отличается на 20 с",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    }
+  ],
+  "warnings": [],
+  "note": ""
 }
