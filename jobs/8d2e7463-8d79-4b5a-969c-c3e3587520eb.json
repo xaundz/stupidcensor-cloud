@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "8d2e7463-8d79-4b5a-969c-c3e3587520eb",
   "action": "search",
-  "status": "running",
+  "status": "ready",
   "repo": "xaundz/stupidcensor-cloud",
   "branch": "main",
   "trackId": "86505309",
@@ -10,9 +10,199 @@
   "trackArtist": "ЗАМАЙ, Слава КПСС",
   "trackDurationMs": 226000,
   "createdAt": "2026-12-15T16:59:36Z",
-  "updatedAt": "2026-12-15T16:59:36Z",
-  "expiresAt": "2026-12-22T16:59:36Z",
+  "updatedAt": "2026-12-15T16:59:42Z",
+  "expiresAt": "2026-12-22T16:59:42Z",
   "etaSeconds": 45,
   "startedAt": "2026-12-15T16:59:36Z",
-  "runUrl": "https://github.com/xaundz/stupidcensor-cloud/actions/runs/49596374685"
+  "runUrl": "https://github.com/xaundz/stupidcensor-cloud/actions/runs/49596374685",
+  "candidates": [
+    {
+      "id": "cand-4773840fe3",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=xmXih90ABYA",
+      "title": "Ангел Утешения",
+      "artist": "",
+      "uploader": "ЗАМАЙ",
+      "durationMs": 227000,
+      "score": 0.968,
+      "warnings": [
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-c9e926893b",
+      "provider": "soundcloud",
+      "pageUrl": "https://soundcloud.com/zamai-music/zv5s5w7hvklo",
+      "title": "Ангел Утешения",
+      "artist": "",
+      "uploader": "ЗАМАЙ",
+      "durationMs": 226000,
+      "score": 0.968,
+      "warnings": [
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true,
+      "unavailable": true,
+      "unavailableReason": "DRM-защита: SoundCloud не отдаёт этот трек для скачивания"
+    },
+    {
+      "id": "cand-2d8d3f500c",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=XCmWibNhsD4",
+      "title": "Ангел Утешения – ЗАМАЙ & Слава КПСС",
+      "artist": "",
+      "uploader": "Олег Овощенский",
+      "durationMs": 227000,
+      "score": 0.887,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-1c798e66c3",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=1p5Z5GnZOmw",
+      "title": "ЗАМАЙ, Слава КПСС - Ангел Утешения (концерт)",
+      "artist": "",
+      "uploader": "Arseny Markov",
+      "durationMs": 219000,
+      "score": 0.833,
+      "warnings": [
+        "концертная запись",
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-dcaa610166",
+      "provider": "soundcloud",
+      "pageUrl": "https://soundcloud.com/filthdirtklib3rt/angel-utesheniya-320kbps",
+      "title": "Ангел Утешения (кпсс&замай)",
+      "artist": "",
+      "uploader": "filthdirtklib3rt",
+      "durationMs": 226000,
+      "score": 0.818,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-ec85bde4b2",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=uuZVL58pWJI",
+      "title": "ЗАМАЙ, Слава КПСС - Ангел Утешения | караоке | минус | инструментал",
+      "artist": "",
+      "uploader": "УДОМЛЯ",
+      "durationMs": 230000,
+      "score": 0.783,
+      "warnings": [
+        "инструментальная версия",
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-1a7dae4d5a",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=spwsLv3lyN0",
+      "title": "SUPERNATURAL - Ангел Утешения",
+      "artist": "",
+      "uploader": "gjcjcb",
+      "durationMs": 226000,
+      "score": 0.776,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-026c202651",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=VDDWRy8ohsw",
+      "title": "\"Ангел утешения\" - Слава КПСС и Замай концерт в Москве 30.10.2022",
+      "artist": "",
+      "uploader": "Barbara Vinegar",
+      "durationMs": 239000,
+      "score": 0.7,
+      "warnings": [
+        "концертная запись",
+        "автор загрузившего не совпадает",
+        "длительность отличается на 13 с",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-202efc1144",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=JZBnnjV0Qfs",
+      "title": "Слава КПСС & Замай - Ангел Утешения (Live) 25.06.2022. Санкт-Петербург. клуб Акакао",
+      "artist": "",
+      "uploader": "FRankLowLife",
+      "durationMs": 208000,
+      "score": 0.68,
+      "warnings": [
+        "концертная запись",
+        "автор загрузившего не совпадает",
+        "длительность отличается на 18 с",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ]
+    },
+    {
+      "id": "cand-f1246b0fcc",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=j-NKm2iRsDs",
+      "title": "Слава КПСС & Замай - Ангел Утешения (Live) 04.12.2022. Санкт-Петербург. Aurora Concert Hall",
+      "artist": "",
+      "uploader": "FRankLowLife",
+      "durationMs": 213000,
+      "score": 0.674,
+      "warnings": [
+        "концертная запись",
+        "автор загрузившего не совпадает",
+        "длительность отличается на 13 с",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ]
+    },
+    {
+      "id": "cand-97ab4dfba9",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=qtzDpaV5Kwg",
+      "title": "Сделал предложение на концерте Славы КПСС и Замая. Поздравили треком \"Ангел утешения\". Антихайп!",
+      "artist": "",
+      "uploader": "Barbara Vinegar",
+      "durationMs": 224000,
+      "score": 0.623,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ]
+    },
+    {
+      "id": "cand-a124e7a3fc",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=U2rOtanwW0M",
+      "title": "ЗАМАЙ, Слава КПСС - Дети | караоке | минус | инструментал",
+      "artist": "",
+      "uploader": "УДОМЛЯ",
+      "durationMs": 241000,
+      "score": 0.569,
+      "warnings": [
+        "инструментальная версия",
+        "автор загрузившего не совпадает",
+        "длительность отличается на 15 с",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ]
+    }
+  ],
+  "warnings": [],
+  "note": ""
 }
