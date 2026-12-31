@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "50ee530d-0d1c-45d9-8729-705267fc6bde",
   "action": "confirm",
-  "status": "running",
+  "status": "published",
   "repo": "xaundz/stupidcensor-cloud",
   "branch": "main",
   "trackId": "73495731",
@@ -10,9 +10,15 @@
   "trackArtist": "MORGENSHTERN, Lil Pump",
   "trackDurationMs": 149000,
   "createdAt": "2026-12-31T22:34:10Z",
-  "updatedAt": "2026-12-31T22:34:10Z",
-  "expiresAt": "2027-01-07T22:34:10Z",
+  "updatedAt": "2026-12-31T22:34:21Z",
+  "expiresAt": "2027-01-07T22:34:21Z",
   "etaSeconds": 75,
   "startedAt": "2026-12-31T22:34:10Z",
-  "runUrl": "https://github.com/xaundz/stupidcensor-cloud/actions/runs/53049154503"
+  "runUrl": "https://github.com/xaundz/stupidcensor-cloud/actions/runs/53049154503",
+  "published": {
+    "audioUrl": "https://github.com/xaundz/stupidcensor-cloud/releases/download/library/73495731-50ee530d-0d1c-45d9-8729-705267fc6bde-ed85a2319f4547f78f0f52e825509abb.m4a",
+    "assetName": "73495731-50ee530d-0d1c-45d9-8729-705267fc6bde-ed85a2319f4547f78f0f52e825509abb.m4a"
+  },
+  "candidateId": "cand-7c1243fda6",
+  "sourceJobId": "a8e65015-9863-49a4-a3db-e3dca8a6ec08"
 }
