@@ -788,7 +788,34 @@
       },
       "addedAt": "2026-11-21T09:05:30Z",
       "updatedAt": "2026-11-21T09:05:30Z"
+    },
+    "73495731": {
+      "trackId": "73495731",
+      "title": "WATAFUK?!",
+      "artists": [
+        "MORGENSHTERN",
+        "Lil Pump"
+      ],
+      "durationMs": 149000,
+      "enabled": true,
+      "audioUrl": "https://github.com/xaundz/stupidcensor-cloud/releases/download/library/73495731-50ee530d-0d1c-45d9-8729-705267fc6bde-ed85a2319f4547f78f0f52e825509abb.m4a",
+      "assetName": "73495731-50ee530d-0d1c-45d9-8729-705267fc6bde-ed85a2319f4547f78f0f52e825509abb.m4a",
+      "releaseTag": "library",
+      "source": {
+        "provider": "soundcloud",
+        "pageUrl": "https://soundcloud.com/nazar-pankov-61734239/morgenshtern-lil-pump-watafuk-1",
+        "title": "MORGENSHTERN & LIL PUMP - WATAFUK?!",
+        "artist": "",
+        "uploader": "MORGENSHTERN,LIL PUMP - WATAFUCK?",
+        "durationMs": 149000,
+        "score": 0.988,
+        "warnings": [
+          "автоматическая проверка не гарантирует отсутствие цензуры"
+        ]
+      },
+      "addedAt": "2026-12-31T22:34:20Z",
+      "updatedAt": "2026-12-31T22:34:20Z"
     }
   },
-  "updatedAt": "2026-11-21T09:05:30Z"
+  "updatedAt": "2026-12-31T22:34:20Z"
 }
