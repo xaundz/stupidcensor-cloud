@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "a8e65015-9863-49a4-a3db-e3dca8a6ec08",
   "action": "search",
-  "status": "running",
+  "status": "ready",
   "repo": "xaundz/stupidcensor-cloud",
   "branch": "main",
   "trackId": "73495731",
@@ -10,9 +10,185 @@
   "trackArtist": "MORGENSHTERN, Lil Pump",
   "trackDurationMs": 149000,
   "createdAt": "2026-12-31T22:32:24Z",
-  "updatedAt": "2026-12-31T22:32:24Z",
-  "expiresAt": "2027-01-07T22:32:24Z",
+  "updatedAt": "2026-12-31T22:32:33Z",
+  "expiresAt": "2027-01-07T22:32:33Z",
   "etaSeconds": 45,
   "startedAt": "2026-12-31T22:32:24Z",
-  "runUrl": "https://github.com/xaundz/stupidcensor-cloud/actions/runs/53048982213"
+  "runUrl": "https://github.com/xaundz/stupidcensor-cloud/actions/runs/53048982213",
+  "candidates": [
+    {
+      "id": "cand-7c1243fda6",
+      "provider": "soundcloud",
+      "pageUrl": "https://soundcloud.com/nazar-pankov-61734239/morgenshtern-lil-pump-watafuk-1",
+      "title": "MORGENSHTERN & LIL PUMP - WATAFUK?!",
+      "artist": "",
+      "uploader": "MORGENSHTERN,LIL PUMP - WATAFUCK?",
+      "durationMs": 149000,
+      "score": 0.988,
+      "warnings": [
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-165abbe4f1",
+      "provider": "soundcloud",
+      "pageUrl": "https://soundcloud.com/user-730079364/watafuk",
+      "title": "Watafuk?!",
+      "artist": "",
+      "uploader": "MORGENSTERN",
+      "durationMs": 149000,
+      "score": 0.963,
+      "warnings": [
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-6aa1f9602e",
+      "provider": "soundcloud",
+      "pageUrl": "https://soundcloud.com/user-937593/morgenshtern-lil-pump-watafuk",
+      "title": "MORGENSHTERN, Lil Pump - WATAFUK?!",
+      "artist": "",
+      "uploader": "Zhara Music",
+      "durationMs": 149000,
+      "score": 0.902,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-59adf2eac8",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=s_anFvYzDf0",
+      "title": "Morgenstern, Lil Pump-WATAFUK",
+      "artist": "",
+      "uploader": "Hustle Music",
+      "durationMs": 149000,
+      "score": 0.888,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-1bea5c8a22",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=j3G_nFeGVbE",
+      "title": "MORGENSHTERN, LIL PUMP - WATAFUK (СЛИВ ТРЕКА)",
+      "artist": "",
+      "uploader": "MORGENSHTERN",
+      "durationMs": 150000,
+      "score": 0.863,
+      "warnings": [
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-2339ae98ad",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=JkxIRIKV-Wc",
+      "title": "MORGENSHTERN & LIL PUMP - WATAFUK - Beats",
+      "artist": "",
+      "uploader": "Sam Hayes",
+      "durationMs": 150000,
+      "score": 0.841,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-d7fb4a05a1",
+      "provider": "soundcloud",
+      "pageUrl": "https://soundcloud.com/clwpjroea563/morgenshtern-lil-pump-watafuk",
+      "title": "MORGENSHTERN & Lil Pump - WATAFUK! (WTF)",
+      "artist": "",
+      "uploader": "yarik4cm",
+      "durationMs": 149000,
+      "score": 0.838,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-9af536dfe6",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=BmaMTFKChhk",
+      "title": "MORGENSHTERN & Lil Pump - WATAFUK?! (International Hit, 2020)",
+      "artist": "",
+      "uploader": "MORGENSHTERN",
+      "durationMs": 149000,
+      "score": 0.834,
+      "warnings": [
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ],
+      "probed": true
+    },
+    {
+      "id": "cand-1dd9dc7d74",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=j1pJ7cJhvxY",
+      "title": "MORGENSHTERN, Lil Pump Watafuk Подробнее – на Ru-Music",
+      "artist": "",
+      "uploader": "morgenstern",
+      "durationMs": 149000,
+      "score": 0.807,
+      "warnings": [
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ]
+    },
+    {
+      "id": "cand-a137012537",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=mRXbp8Bsefo",
+      "title": "MORGENSHTERN, Lil Pump WATAFUK؟! remix by L1nkS",
+      "artist": "",
+      "uploader": "MR Xaker",
+      "durationMs": 150000,
+      "score": 0.779,
+      "warnings": [
+        "ремикс",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ]
+    },
+    {
+      "id": "cand-35de234388",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=9Rn8eE_-Jzc",
+      "title": "MORGENSHTERN & LIL PUMP - WATAFUK TYPE BEAT",
+      "artist": "",
+      "uploader": "lxnex",
+      "durationMs": 162000,
+      "score": 0.777,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "длительность отличается на 13 с",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ]
+    },
+    {
+      "id": "cand-655db7630f",
+      "provider": "youtube",
+      "pageUrl": "https://www.youtube.com/watch?v=MnPKqBKjgF8",
+      "title": "MORGENSTERN, Lil Pump - WATAFUK (Оригина́л)",
+      "artist": "",
+      "uploader": "Jack Crack",
+      "durationMs": 149000,
+      "score": 0.76,
+      "warnings": [
+        "автор загрузившего не совпадает",
+        "автоматическая проверка не гарантирует отсутствие цензуры"
+      ]
+    }
+  ],
+  "warnings": [],
+  "note": ""
 }
